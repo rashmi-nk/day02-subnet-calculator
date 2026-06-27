@@ -1,0 +1,20 @@
+# Sample subnet file — one CIDR per line
+# Lines starting with # are ignored
+
+# Office LANs
+192.168.1.0/24
+192.168.10.0/26
+10.0.0.0/16
+
+# Data centre ranges
+172.16.0.0/20
+172.16.100.0/28
+
+# Point-to-point links
+10.255.255.0/30
+
+# Public ranges
+203.0.113.0/29
+
+# Edge case — intentional host bits set (will be normalised)
+192.168.50.50/24
